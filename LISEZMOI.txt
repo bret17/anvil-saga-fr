@@ -1,0 +1,55 @@
+﻿============================================================
+  ANVIL SAGA — PATCH DE TRADUCTION FRANÇAISE (100 %)
+============================================================
+
+Ce patch traduit intégralement les 9 815 lignes d'Anvil Saga en français
+(menus, interface, tutoriel, dialogues, quêtes, événements, bulles PNJ,
+objets, meubles, équipements et succès).
+
+Aucun logiciel supplémentaire (ni Python) n'est requis sur Windows 10 / 11.
+
+------------------------------------------------------------
+INSTALLATION (2 CLICS)
+------------------------------------------------------------
+1. Décompressez tout le dossier de cette archive (ex. sur votre Bureau).
+2. Assurez-vous qu'Anvil Saga est fermé.
+3. Double-cliquez sur :
+      Installer_Traduction_FR.bat
+
+   -> L'installateur détecte automatiquement votre dossier Steam d'Anvil Saga
+      (ou vous permet de le choisir si le jeu est ailleurs).
+   -> Une sauvegarde originale (resources.assets.bak) est créée automatiquement.
+
+------------------------------------------------------------
+ACTIVER LE FRANÇAIS DANS LE JEU
+------------------------------------------------------------
+1. Lancez Anvil Saga.
+2. Ouvrez "Settings" (Paramètres) -> "Language" (Langue).
+3. Sélectionnez la 2e option : "Русский".
+   (Si le menu ne bascule pas aussitôt, fermez et relancez le jeu.)
+
+Pourquoi "Русский" ?
+Le moteur du jeu utilise la colonne anglaise en interne pour relier les
+portraits des personnages aux dialogues. En remplaçant le 2e créneau de langue
+(qui utilise la même police pixel-art AlphaPixels avec tous les accents
+français), 100 % des portraits et des dialogues fonctionnent sans aucun bug.
+
+------------------------------------------------------------
+DÉSINSTALLATION
+------------------------------------------------------------
+Double-cliquez simplement sur :
+   Desinstaller_Traduction_FR.bat
+
+Vous pouvez également restaurer les fichiers originaux à tout moment via Steam
+(Clic droit sur Anvil Saga -> Propriétés -> Fichiers installés ->
+Vérifier l'intégrité des fichiers du jeu).
+
+------------------------------------------------------------
+PERSONNALISER UNE TRADUCTION
+------------------------------------------------------------
+Toutes les lignes françaises sont modifiables dans :
+   donnees\traduction_fr.tsv
+
+Après modification, relancez simplement Installer_Traduction_FR.bat.
+(Ne modifiez pas les colonnes Ligne et Cle, conservez les balises
+<color=...>, <b>, <i>, {0}, {1}, {2}, #apprentice et les \n internes.)
